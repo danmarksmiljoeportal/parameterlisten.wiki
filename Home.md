@@ -10,7 +10,7 @@ You can learn more about using the REST service via Swagger. You can find links 
 
 | Environment | Type | Endpoint | 
 | ----------- | ---------------- |----| 
-| UDV | REST | https://jord-api.udv.miljoeportal.dk/ |
+| UDV | REST | https://parameterlisten-api.udv.miljoeportal.dk/ |
 | UDV | Swagger | https://parameterlisten-api.udv.miljoeportal.dk/swagger/ |
 | UDV | Website | https://parameterlisten.udv.miljoeportal.dk/ |
 | TEST | REST | https://parameterlisten-api.test.miljoeportal.dk/ |
