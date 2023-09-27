@@ -13,13 +13,13 @@ You can learn more about using the REST service via Swagger. You can find links 
 | UDV | REST | https://jord-api.udv.miljoeportal.dk/ |
 | UDV | Swagger | https://parameterlisten-api.udv.miljoeportal.dk/swagger/ |
 | UDV | Website | https://parameterlisten.udv.miljoeportal.dk/ |
-| TEST | REST | https://jord-api.test.miljoeportal.dk/ |
+| TEST | REST | https://parameterlisten-api.test.miljoeportal.dk/ |
 | TEST | Swagger | https://parameterlisten-api.test.miljoeportal.dk/swagger/ |
 | TEST | Website | https://parameterlisten.test.miljoeportal.dk/ |
-| DEMO | REST | https://jord-api.demo.miljoeportal.dk/ |
+| DEMO | REST | https://parameterlisten-api.demo.miljoeportal.dk/ |
 | DEMO | Swagger | https://parameterlisten-api.demo.miljoeportal.dk/swagger/ |
 | DEMO | Website | https://parameterlisten.demo.miljoeportal.dk/ |
-| PROD | REST | https://jord-api.miljoeportal.dk/ |
+| PROD | REST | https://parameterlisten-api.miljoeportal.dk/ |
 | PROD | Swagger | https://parameterlisten-api.miljoeportal.dk/swagger/ |
 | PROD | Website | https://parameterlisten.miljoeportal.dk/ |
 
