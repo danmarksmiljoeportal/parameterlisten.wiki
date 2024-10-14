@@ -1,4 +1,4 @@
-This is a feature heklp user aware that the system to recurringly contact stancode to check whether the current parameter objects in parameterlisten system is in sync with those of stancode.
+This is a feature help user aware that the system to recurringly contact stancode to check whether the current parameter objects in parameterlisten system is in sync with those of stancode.
 This is expected to be done by contacting the stancode API and comparing stancode list 1008 records with all IsCurrent=TRUE parameters in parameterlisten system.
 We will extend the "Parameter" object with a new attribute called "InStancodeSync" (bit), default=TRUE.
 We will also store values to manage:
